@@ -350,14 +350,19 @@ header.site{
 .gallery::-webkit-scrollbar-thumb{ background: var(--border-2); border-radius: 4px; }
 .gallery-slot{
   flex: 0 0 auto;
-  width: min(360px, 78vw);
+  width: min(420px, 82vw);
   aspect-ratio: 4/3;
   scroll-snap-align: start;
   border-radius: var(--radius-sm);
-  border: 1px dashed var(--border-2);
+  border: 1px solid var(--border);
   background: var(--bg-panel);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--text-faint);
+  overflow: hidden;
+}
+.gallery-slot img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 .gallery-slot svg{ width: 44px; height: 44px; opacity: 0.6; color: var(--text-faint); }
 
